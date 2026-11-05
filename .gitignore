@@ -2,6 +2,10 @@
 /public/
 /resources/_gen/
 
+# Hugo example site build output
+themes/up-business-theme/hugoBasicExample/public/
+themes/up-business-theme/hugoBasicExample/resources/
+
 # Hugo cache
 /.hugo_build.lock
 
