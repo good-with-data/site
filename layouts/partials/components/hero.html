@@ -1,0 +1,34 @@
+{{/*
+Hero Component
+Usage:
+  {{ partial "components/hero.html" }}
+
+Displays the hero section with headline, description, and buttons.
+*/}}
+
+<section class="section">
+  <div class="container">
+    <div class="hero-wrapper">
+      <div id="left-hero-column">
+        <div class="hero-intro-wrapper">
+          <div class="vflex-48">
+            <div class="vflex-36">
+              <h1>Good With Data CIC</h1>
+              <div class="max-width-500">
+                We are a non-profit, community interest company, that provides data-focused consultancy services to NGOs and the charity sector.<br><br>
+                We specialise in the development of Generative AI based products including chatbots, expert advisors and funding application assistants.
+              </div>
+            </div>
+            <div class="btn-wrapper">
+              {{ partial "components/button.html" (dict "text" "What we do" "href" "/what_we_do" "arrow" true) }}
+              {{ partial "components/button.html" (dict "text" "Get in touch" "href" "mailto:hello@goodwithdata.org.uk" "variant" "secondary" "arrow" true) }}
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="chatbot-wrapper">
+        {{ partial "components/chatbot.html" }}
+      </div>
+    </div>
+  </div>
+</section>

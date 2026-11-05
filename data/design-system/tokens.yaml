@@ -1,0 +1,163 @@
+# Good With Data Design System - Design Tokens
+# This file contains all the foundational design tokens for the site
+
+# ============================================
+# COLOR PALETTES
+# ============================================
+
+# Original PrismML-style palette (default)
+original:
+  negative: "#e8e4df"      # Background
+  positive: "#262c35"      # Primary text
+  positive-bold: "#12151a" # Bold text
+  positive-muted: "#4c5159" # Secondary text
+  accent: "#cebebe"        # Accent/rose color
+
+# Palette 1: Trustworthy Blue
+palette-1:
+  negative: "#f8f9fa"
+  positive: "#1a2332"
+  positive-bold: "#0f1419"
+  positive-muted: "#6c757d"
+  accent: "#3a86ff"
+
+# Palette 2: Earthy Green
+palette-2:
+  negative: "#f5f7f4"
+  positive: "#2d3728"
+  positive-bold: "#1a2314"
+  positive-muted: "#5a6a52"
+  accent: "#4caf50"
+
+# Palette 3: Warm Professional
+palette-3:
+  negative: "#fff8f0"
+  positive: "#3d2914"
+  positive-bold: "#1a120a"
+  positive-muted: "#8b6b4a"
+  accent: "#ff8c42"
+
+# Palette 4: Modern Purple
+palette-4:
+  negative: "#fafafa"
+  positive: "#2d1b69"
+  positive-bold: "#1a0f3d"
+  positive-muted: "#6a5acd"
+  accent: "#8e2de2"
+
+# Palette 5: Monochrome Minimalist
+palette-5:
+  negative: "#ffffff"
+  positive: "#121212"
+  positive-bold: "#000000"
+  positive-muted: "#757575"
+  accent: "#424242"
+
+# Palette 6: Deep Ocean
+palette-6:
+  negative: "#f0f8ff"
+  positive: "#0a2463"
+  positive-bold: "#051236"
+  positive-muted: "#5a7bc4"
+  accent: "#3e92cc"
+
+# Palette 7: Sunset Orange
+palette-7:
+  negative: "#fff5e6"
+  positive: "#6b3e26"
+  positive-bold: "#3d2013"
+  positive-muted: "#a07851"
+  accent: "#ff7f50"
+
+# Palette 8: Forest Canopy
+palette-8:
+  negative: "#f8f9fa"
+  positive: "#1e3d33"
+  positive-bold: "#0f1f1a"
+  positive-muted: "#4a7c6f"
+  accent: "#28a745"
+
+# Palette 9: Royal Elegance
+palette-9:
+  negative: "#fafafa"
+  positive: "#3d2b58"
+  positive-bold: "#1e162b"
+  positive-muted: "#7a6db8"
+  accent: "#7c3aed"
+
+# Palette 10: Retro Futurism
+palette-10:
+  negative: "#f0f0f0"
+  positive: "#1a1a2e"
+  positive-bold: "#0a0a17"
+  positive-muted: "#6a6a8a"
+  accent: "#e94560"
+
+# ============================================
+# TYPOGRAPHY
+# ============================================
+
+fonts:
+  primary: "'Inter', sans-serif"
+  monospace: "'DM Mono', monospace"
+
+font-sizes:
+  xs: "12px"
+  sm: "14px"
+  base: "16px"
+  lg: "18px"
+  xl: "20px"
+  xxl: "24px"
+  xxxl: "32px"
+  display: "48px"
+
+font-weights:
+  normal: 400
+  medium: 500
+  semibold: 600
+  bold: 700
+
+line-heights:
+  base: "1.5em"
+  tight: "1.2em"
+  loose: "1.8em"
+
+# ============================================
+# SPACING
+# ============================================
+
+spacing:
+  xs: "4px"
+  sm: "8px"
+  md: "12px"
+  lg: "16px"
+  xl: "24px"
+  xxl: "32px"
+  xxxl: "48px"
+  section: "80px"
+
+# ============================================
+# BORDER RADIUS
+# ============================================
+
+border-radius:
+  sm: "4px"
+  base: "8px"
+  lg: "15px 24px"  # Special beveled radius for buttons/cards
+  circle: "50%"
+
+# ============================================
+# SHADOWS
+# ============================================
+
+shadows:
+  sm: "0 2px 4px rgba(0, 0, 0, 0.1)"
+  base: "0 4px 12px rgba(0, 0, 0, 0.1)"
+
+# ============================================
+# TRANSITIONS
+# ============================================
+
+transitions:
+  base: "all 0.2s ease"
+  slow: "all 0.3s ease"

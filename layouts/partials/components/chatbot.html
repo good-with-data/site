@@ -1,0 +1,31 @@
+{{/*
+Chatbot Component
+Usage:
+  {{ partial "components/chatbot.html" }}
+
+Displays a chatbot interface with a message area and input field.
+*/}}
+
+<div class="chatbot-wrapper">
+  <div class="chatbot-container">
+    <div class="chatbot-header">
+      <span class="chatbot-title">Talk to us</span>
+    </div>
+    <div class="chatbot-messages">
+      <div class="chatbot-message bot">
+        <div class="message-content">
+          You can:<br>
+          Tell us what you need help with<br>
+          Ask us about our work<br>
+          Ask us about our previous projects<br>
+          Ask us how we can help you<br>
+          Ask us to contact you
+        </div>
+      </div>
+    </div>
+    <div class="chatbot-input-wrapper">
+      <input type="text" class="chatbot-input" placeholder="Type your message...">
+      <button class="chatbot-send">→</button>
+    </div>
+  </div>
+</div>

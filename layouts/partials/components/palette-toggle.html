@@ -1,0 +1,42 @@
+{{/*
+Palette Toggle Component
+Usage:
+  {{ partial "components/palette-toggle.html" }}
+
+Displays palette toggle buttons in the header.
+*/}}
+
+<div class="palette-toggle">
+  <button class="palette-btn" data-palette="" title="Original">O</button>
+  <button class="palette-btn" data-palette="palette-1" title="Trustworthy Blue">1</button>
+  <button class="palette-btn" data-palette="palette-2" title="Earthy Green">2</button>
+  <button class="palette-btn" data-palette="palette-3" title="Warm Professional">3</button>
+  <button class="palette-btn" data-palette="palette-4" title="Modern Purple">4</button>
+  <button class="palette-btn" data-palette="palette-5" title="Monochrome">5</button>
+  <button class="palette-btn" data-palette="palette-6" title="Deep Ocean">6</button>
+  <button class="palette-btn" data-palette="palette-7" title="Sunset Orange">7</button>
+  <button class="palette-btn" data-palette="palette-8" title="Forest Canopy">8</button>
+  <button class="palette-btn" data-palette="palette-9" title="Royal Elegance">9</button>
+  <button class="palette-btn" data-palette="palette-10" title="Retro Futurism">10</button>
+</div>
+
+<script>
+// Palette toggle functionality
+document.addEventListener("DOMContentLoaded", function () {
+    const paletteBtns = document.querySelectorAll('.palette-btn');
+    paletteBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            // Remove active class from all buttons
+            paletteBtns.forEach(b => b.classList.remove('active'));
+            // Add active class to clicked button
+            this.classList.add('active');
+            // Remove all palette classes from body
+            document.body.className = '';
+            // Add the selected palette class
+            if (this.dataset.palette) {
+                document.body.classList.add(this.dataset.palette);
+            }
+        });
+    });
+});
+</script>

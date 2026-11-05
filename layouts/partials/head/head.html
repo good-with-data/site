@@ -1,0 +1,39 @@
+<head>
+  <!-- Title -->
+  <title>{{ .Site.Title }} {{ with .Title }} | {{ . }} {{ end }}</title>
+
+  <!-- Meta -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+  <meta name="description" content="{{ if .IsHome }}{{ .Site.Params.description }}{{ else if .Description }}{{ .Description }}{{ else }}{{ .Site.Params.description }}{{end}}" />
+
+  <!-- Favicons and Manifest -->
+  {{ partial "head/_favicons.html" . }}
+
+  <!-- SEO: Google Analytics -->
+  {{ partial "head/_seo.html" . }}
+
+  <!-- Google Analytics -->
+  {{ template "_internal/google_analytics.html" . }}
+
+  <!-- Theme Resources -->
+  {{ partial "head/_resources.html" . }}
+
+  <!-- Design System CSS (loaded after theme to override) -->
+  {{- $designSystemCSS := resources.Get "css/design-system.css" -}}
+  {{- if $designSystemCSS -}}
+  <style>{{ $designSystemCSS.Content | safeCSS }}</style>
+  {{- else -}}
+  <link rel="stylesheet" href="/css/design-system.css">
+  {{- end -}}
+
+  <!-- RSS -->
+  {{ range .AlternativeOutputFormats -}}
+    {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
+  {{ end -}}
+  
+  <!-- Google Fonts for Design System -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>

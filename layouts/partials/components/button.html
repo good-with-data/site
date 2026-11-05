@@ -1,0 +1,20 @@
+{{/*
+Button Component
+Usage:
+  {{ partial "components/button.html" (dict "text" "Click me" "href" "/page" "variant" "primary") }}
+
+Variants:
+  - primary: Solid dark button (default)
+  - secondary: Outline button
+  - text: Text-only button
+*/}}
+
+{{- $variant := .variant | default "primary" -}}
+{{- $text := .text | default "Button" -}}
+{{- $href := .href | default "#" -}}
+{{- $arrow := .arrow | default false -}}
+
+<a href="{{ $href }}" class="btn btn--{{ $variant }}" {{ if eq $variant "secondary" }}style="background-color: transparent; color: var(--positive); border: 1px solid var(--positive);"{{ end }}>
+  <span class="btn-text">{{ $text }}</span>
+  {{ if $arrow }}<span class="btn-arrow">→</span>{{ end }}
+</a>

@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en">
+  {{ partial "head/head.html" . }}
+  <body>
+    {{- partial "components/header.html" . -}}
+    {{- block "main" . -}}{{- end -}}
+    {{- partial "components/footer.html" . -}}
+    {{- partial "components/palette-toggle.html" . -}}
+  </body>
+</html>
