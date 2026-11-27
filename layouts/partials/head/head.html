@@ -16,10 +16,7 @@
   <!-- Google Analytics -->
   {{ template "_internal/google_analytics.html" . }}
 
-  <!-- Theme Resources -->
-  {{ partial "head/_resources.html" . }}
-
-  <!-- Design System CSS (loaded after theme to override) -->
+  <!-- Design System CSS -->
   {{- $designSystemCSS := resources.Get "css/design-system.css" -}}
   {{- if $designSystemCSS -}}
   <style>{{ $designSystemCSS.Content | safeCSS }}</style>
