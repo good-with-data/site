@@ -561,6 +561,35 @@ p {
     background-color: var(--positive);
 }
 
+/* Main Content */
+.main-content {
+    flex: 1;
+}
+
+.article {
+    margin-bottom: var(--space-xxl);
+}
+
+.article h1,
+.article h2,
+.article h3 {
+    margin-bottom: var(--space-md);
+}
+
+.article p {
+    margin-bottom: var(--space-md);
+    color: var(--positive-muted);
+}
+
+.article a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.article a:hover {
+    text-decoration: underline;
+}
+
 .footer-copyright-full {
     width: 100%;
     padding: var(--space-md) 0;
